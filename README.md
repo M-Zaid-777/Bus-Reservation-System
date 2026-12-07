@@ -1,33 +1,25 @@
-# Bus-Reservation-System
+# Bus Reservation System
 
-C++ console application for managing bus information and passenger seat reservations. This university project uses a menu-driven interface for bus schedules, routes, fares, and seat allocation.
+A C++ console program for managing buses and passenger seat reservations. The project uses a menu-based workflow for bus routes, schedules, fares, and seat allocation.
 
-## Features
+## What it does
 
-- Register bus details, driver names, routes, arrival/departure times, and fares.
-- Reserve passenger seats for configured buses.
-- Work with a seating layout of up to 32 seats per bus.
+- Records bus details, driver names, routes, times, and fares.
+- Reserves passenger seats on configured buses.
+- Supports a seating layout of up to 32 seats per bus.
 
-## Project structure
+## Project file
 
-- `Bus Reservation System.cpp` — console application source.
+- `Bus Reservation System.cpp` contains the console application.
 
-## Technology
+## Build it locally
 
-C++ / Windows.
+Compile the source file with a compatible Windows C++ compiler. It uses Windows-specific console operations, so it may need changes to build on other operating systems.
 
-## Local setup
+## Hosting
 
-Compile `Bus Reservation System.cpp` using a compatible Windows C++ toolchain. The source uses platform-specific console operations; check compatibility before building on another operating system.
-
-## Deployment
-
-This is a console application. GitHub hosts its source; GitHub Pages does not execute C++ console programs.
-
-## Repository contents
-
-Source files and supplied assets are retained. Generated build output and Python caches are excluded. Keep private credentials in local environment configuration.
+GitHub can host the source code, but GitHub Pages cannot run a C++ console program.
 
 ## License
 
-No project license was supplied. Review ownership and third-party asset licenses before redistribution.
+No license file was included with the project. Confirm ownership before redistributing it.
