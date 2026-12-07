@@ -1,0 +1,26 @@
+# Local secrets and editor files
+.env
+.env.*
+!.env.example
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
+
+.vs/
+Debug/
+Release/
+x64/
+x86/
+ipch/
+*.obj
+*.pdb
+*.pch
+*.sdf
+*.suo
+*.exe
+*.ilk
+*.idb
+*.tlog
+*.lastbuildstate
