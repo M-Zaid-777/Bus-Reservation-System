@@ -1,6 +1,16 @@
 # Bus-Reservation-System
 
-C++ console bus-reservation university project.
+C++ console application for managing bus information and passenger seat reservations. This university project uses a menu-driven interface for bus schedules, routes, fares, and seat allocation.
+
+## Features
+
+- Register bus details, driver names, routes, arrival/departure times, and fares.
+- Reserve passenger seats for configured buses.
+- Work with a seating layout of up to 32 seats per bus.
+
+## Project structure
+
+- `Bus Reservation System.cpp` — console application source.
 
 ## Technology
 
