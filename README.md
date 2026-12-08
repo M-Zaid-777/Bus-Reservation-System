@@ -6,7 +6,8 @@ A C++ console program for managing buses and passenger seat reservations. The pr
 
 - Records bus details, driver names, routes, times, and fares.
 - Reserves passenger seats on configured buses.
-- Supports a seating layout of up to 32 seats per bus.
+- Supports up to five bus entries, with 32 seats per bus.
+- Keeps bus details and reservations in memory. They reset when the program closes.
 
 ## Project file
 
